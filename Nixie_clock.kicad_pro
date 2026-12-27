@@ -539,6 +539,21 @@
         "wire_width": 6
       },
       {
+        "clearance": 0.4,
+        "diff_pair_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "167V",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.2,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3
+      },
+      {
         "bus_width": 12,
         "clearance": 0.2,
         "diff_pair_gap": 0.25,
@@ -548,7 +563,7 @@
         "microvia_drill": 0.1,
         "name": "PWR",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 0,
+        "priority": 1,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.4,
         "tuning_profile": "",
@@ -566,6 +581,22 @@
       {
         "netclass": "PWR",
         "pattern": "+5V"
+      },
+      {
+        "netclass": "167V",
+        "pattern": "/U6-D(0|1|2|3|4|5|6|7)"
+      },
+      {
+        "netclass": "167V",
+        "pattern": "/U(2-D0|2-D1|2-D2|2-D3|2-D4|2-D5|2-D6|2-D7|4-D0|4-D1|4-D2|4-D3|4-D4|4-D5|4-D6|4-D7|6-D0|6-D1|6-D2|6-D3|6-D4|6-D5|6-D6|6-D7|7-D0|7-D1|7-D2|7-D3|7-D4|7-D5|7-D6|7-D7|8-D0|8-D1|8-D2|8-D3|8-D4|8-D5|8-D6|8-D7|9-D0|9-D1|9-D2|9-D3|9-D4|9-D5|9-D6|9-D7|10-D0|10-D1|10-D2|10-D3|10-D4|10-D5|10-D6|10-D7|11-D0|11-D1|11-D2|11-D3)"
+      },
+      {
+        "netclass": "167V",
+        "pattern": "167V"
+      },
+      {
+        "netclass": "167V",
+        "pattern": "/N(1-A|2-A|3-A|4-A|5-A|6-A)"
       }
     ]
   },
