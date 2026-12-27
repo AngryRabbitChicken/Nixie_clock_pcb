@@ -204,6 +204,14 @@
 		(path "/202e14de-4ace-4ce4-be4b-d33ac16a347b")
 		(sheetname "/")
 		(sheetfile "Nixie_clock.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "3" "13" "8" "12" "9" "19" "11" "20" "1" "10" "2" "4" "5" "6" "7"
+					"14" "15" "16" "17" "18"
+				)
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -688,6 +696,12 @@
 		(path "/56376341-79f6-433b-901c-52ea01b3902d")
 		(sheetname "/")
 		(sheetfile "Nixie_clock.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "5" "6" "7" "8" "9" "0" "LHDP" "A" "RHDP")
+			)
+		)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
 			(start -7.62 0.15748)
@@ -921,6 +935,12 @@
 		(path "/0b4ba374-f523-4150-903e-29be1e005615")
 		(sheetname "/")
 		(sheetfile "Nixie_clock.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "5" "6" "7" "8" "9" "0" "LHDP" "A" "RHDP")
+			)
+		)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
 			(start -7.62 0.15748)
@@ -1154,6 +1174,12 @@
 		(path "/8a62ab6e-e967-4d39-be52-f105d4273771")
 		(sheetname "/")
 		(sheetfile "Nixie_clock.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "5" "6" "7" "8" "9" "0" "LHDP" "A" "RHDP")
+			)
+		)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
 			(start -7.62 0.15748)
@@ -1403,6 +1429,14 @@
 		(path "/44dcb4ab-81a3-442e-9e01-26447533a5a8")
 		(sheetname "/")
 		(sheetfile "Nixie_clock.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "3" "13" "8" "12" "9" "19" "11" "20" "1" "10" "2" "4" "5" "6" "7"
+					"14" "15" "16" "17" "18"
+				)
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1887,6 +1921,12 @@
 		(path "/0bb14069-0502-4dbb-a12c-52bcfc3c383d")
 		(sheetname "/")
 		(sheetfile "Nixie_clock.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "5" "6" "7" "8" "9" "0" "LHDP" "A" "RHDP")
+			)
+		)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
 			(start -7.62 0.15748)
@@ -2136,6 +2176,12 @@
 		(path "/f3c7797e-0628-4e3a-9257-5fe4c676ed52")
 		(sheetname "/")
 		(sheetfile "Nixie_clock.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2292,6 +2338,14 @@
 		(path "/dc665c07-5026-43ae-887c-7a127bbcb89f")
 		(sheetname "/")
 		(sheetfile "Nixie_clock.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "3" "13" "8" "12" "9" "19" "11" "20" "1" "10" "2" "4" "5" "6" "7"
+					"14" "15" "16" "17" "18"
+				)
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2792,6 +2846,12 @@
 		(path "/037dc475-31ee-4e54-9f77-434a49bc0ec9")
 		(sheetname "/")
 		(sheetfile "Nixie_clock.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins)
+			)
+		)
 		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -2890,6 +2950,12 @@
 		(path "/5923bdef-b6cc-415b-b9ce-3d32cac8a590")
 		(sheetname "/")
 		(sheetfile "Nixie_clock.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "5" "6" "7" "8" "9" "0" "LHDP" "A" "RHDP")
+			)
+		)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
 			(start -7.62 0.15748)
@@ -3123,6 +3189,12 @@
 		(path "/0545fa5c-f6c1-4a5d-b842-60aa1da940a7")
 		(sheetname "/")
 		(sheetfile "Nixie_clock.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "5" "6" "7" "8" "9" "0" "LHDP" "A" "RHDP")
+			)
+		)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
 			(start -7.62 0.15748)
@@ -3372,6 +3444,12 @@
 		(path "/81eba6e0-2a4a-4917-9c2c-c642ea0f30e0")
 		(sheetname "/")
 		(sheetfile "Nixie_clock.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins)
+			)
+		)
 		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -3486,6 +3564,14 @@
 		(path "/c4d6184e-8d4c-4892-b666-45e8d523b979")
 		(sheetname "/")
 		(sheetfile "Nixie_clock.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "3" "13" "8" "12" "9" "19" "11" "20" "1" "10" "2" "4" "5" "6" "7"
+					"14" "15" "16" "17" "18"
+				)
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3986,6 +4072,14 @@
 		(path "/1200ac19-a252-4e6c-9560-3035fbc78422")
 		(sheetname "/")
 		(sheetfile "Nixie_clock.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "3" "13" "8" "12" "9" "19" "11" "20" "1" "10" "2" "4" "5" "6" "7"
+					"14" "15" "16" "17" "18"
+				)
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4486,6 +4580,12 @@
 		(path "/cc08c00c-4889-41ea-bf6a-8bd78afd5082")
 		(sheetname "/")
 		(sheetfile "Nixie_clock.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4642,6 +4742,14 @@
 		(path "/a8ba45db-ec5e-4a48-bb65-a8919db44756")
 		(sheetname "/")
 		(sheetfile "Nixie_clock.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "3" "13" "8" "12" "9" "19" "11" "20" "1" "10" "2" "4" "5" "6" "7"
+					"14" "15" "16" "17" "18"
+				)
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5142,6 +5250,14 @@
 		(path "/4ebc1272-7b69-4037-9638-8f3643f5d760")
 		(sheetname "/")
 		(sheetfile "Nixie_clock.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "3" "13" "8" "12" "9" "19" "11" "20" "1" "10" "2" "4" "5" "6" "7"
+					"14" "15" "16" "17" "18"
+				)
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5642,6 +5758,12 @@
 		(path "/d1740dfd-a9da-494d-bedc-59aa9a8593fe")
 		(sheetname "/")
 		(sheetfile "Nixie_clock.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins)
+			)
+		)
 		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -5756,6 +5878,12 @@
 		(path "/874c5366-5a44-4efb-a360-0a9a9a656483")
 		(sheetname "/")
 		(sheetfile "Nixie_clock.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5912,6 +6040,12 @@
 		(path "/365e553b-d39e-4840-8a55-787c0ccb4768")
 		(sheetname "/")
 		(sheetfile "Nixie_clock.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6068,6 +6202,12 @@
 		(path "/88c9f604-a930-46f7-8f92-6d06647f9a03")
 		(sheetname "/")
 		(sheetfile "Nixie_clock.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins)
+			)
+		)
 		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -6182,6 +6322,14 @@
 		(path "/1c1109d4-7303-4d7c-8a46-3dd3e45d1d5f")
 		(sheetname "/")
 		(sheetfile "Nixie_clock.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "3" "13" "8" "12" "9" "19" "11" "20" "1" "10" "2" "4" "5" "6" "7"
+					"14" "15" "16" "17" "18"
+				)
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6682,6 +6830,12 @@
 		(path "/64cd93cd-caf5-4569-bf4f-8105aa8b09ac")
 		(sheetname "/")
 		(sheetfile "Nixie_clock.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6838,6 +6992,12 @@
 		(path "/901fd317-7a36-45d5-8e24-4331fd29faa8")
 		(sheetname "/")
 		(sheetfile "Nixie_clock.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6999,6 +7159,12 @@
 		(path "/e40e94ae-afdf-4a70-861c-3e1031da9c57")
 		(sheetname "/")
 		(sheetfile "Nixie_clock.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7161,6 +7327,12 @@
 		(path "/ffbcf724-95af-47c5-a13b-78f23941c46f")
 		(sheetname "/")
 		(sheetfile "Nixie_clock.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7323,6 +7495,12 @@
 		(path "/8308c0f0-31ae-487c-8631-94a9ac77a55e")
 		(sheetname "/")
 		(sheetfile "Nixie_clock.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7485,6 +7663,12 @@
 		(path "/3551b909-c8f8-4774-bc3b-22ec1d3f2967")
 		(sheetname "/")
 		(sheetfile "Nixie_clock.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7647,6 +7831,12 @@
 		(path "/c73c09c2-4623-4901-b93e-620b4f4a24c6")
 		(sheetname "/")
 		(sheetfile "Nixie_clock.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7809,6 +7999,12 @@
 		(path "/5edb6537-cf37-4d58-ab31-97c9bfaee34d")
 		(sheetname "/")
 		(sheetfile "Nixie_clock.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7971,6 +8167,12 @@
 		(path "/14c605ca-4c5f-4ecf-85a5-2346ea0bd4be")
 		(sheetname "/")
 		(sheetfile "Nixie_clock.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8133,6 +8335,12 @@
 		(path "/107ffbe2-8e0d-4cad-ba19-12ae353a86de")
 		(sheetname "/")
 		(sheetfile "Nixie_clock.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8507,6 +8715,12 @@
 		(path "/f9de5252-14cb-40fe-bbe3-bb133ef5bc82")
 		(sheetname "/")
 		(sheetfile "Nixie_clock.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8669,6 +8883,12 @@
 		(path "/fde0aeda-a9f2-410a-8b52-5ceb61314a68")
 		(sheetname "/")
 		(sheetfile "Nixie_clock.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8831,6 +9051,12 @@
 		(path "/c22289c7-507d-4341-bd75-13db9fb37f74")
 		(sheetname "/")
 		(sheetfile "Nixie_clock.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8993,6 +9219,12 @@
 		(path "/e6e5077f-c3dc-4295-927d-6b3874cd6025")
 		(sheetname "/")
 		(sheetfile "Nixie_clock.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9155,6 +9387,12 @@
 		(path "/0e618b21-cf5c-4fed-85fb-8cdc912c7b66")
 		(sheetname "/")
 		(sheetfile "Nixie_clock.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9317,6 +9555,12 @@
 		(path "/8fef2e7f-d0f1-4227-9366-a9fa00f03577")
 		(sheetname "/")
 		(sheetfile "Nixie_clock.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9479,6 +9723,12 @@
 		(path "/36cd73f5-4980-4a4a-b349-422fd920a520")
 		(sheetname "/")
 		(sheetfile "Nixie_clock.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9641,6 +9891,12 @@
 		(path "/b806d745-c78b-41eb-b098-2e4a6f9ffd71")
 		(sheetname "/")
 		(sheetfile "Nixie_clock.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10079,6 +10335,36 @@
 		(path "/4837534a-b84e-4b84-b9e9-452234e9036f")
 		(sheetname "/")
 		(sheetfile "Nixie_clock.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+			(unit
+				(name "B")
+				(pins "3" "4")
+			)
+			(unit
+				(name "C")
+				(pins "5" "6")
+			)
+			(unit
+				(name "D")
+				(pins "9" "8")
+			)
+			(unit
+				(name "E")
+				(pins "11" "10")
+			)
+			(unit
+				(name "F")
+				(pins "13" "12")
+			)
+			(unit
+				(name "G")
+				(pins "14" "7")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10500,6 +10786,14 @@
 		(path "/0b035d1f-b2ab-436e-8acc-ec054599b61f")
 		(sheetname "/")
 		(sheetfile "Nixie_clock.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "15" "16" "9" "10" "8" "2" "3" "14" "13" "12" "11" "4" "5"
+					"6" "7"
+				)
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11066,6 +11360,12 @@
 		(path "/0c3a739b-c9d9-4279-84a8-5b1bb9985b34")
 		(sheetname "/")
 		(sheetfile "Nixie_clock.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11228,6 +11528,12 @@
 		(path "/955281b7-2c97-4821-a765-ed1b73c04c46")
 		(sheetname "/")
 		(sheetfile "Nixie_clock.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11390,6 +11696,12 @@
 		(path "/3cac66a5-af24-42a9-af25-51d7820568fe")
 		(sheetname "/")
 		(sheetfile "Nixie_clock.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
